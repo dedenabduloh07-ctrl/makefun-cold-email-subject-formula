@@ -1,2 +1,0 @@
-Formula: [Name], [outcome + number] for [company] in [timeframe], no [pain]?
-Example: Maya, cut Northwind Clinics' no-shows 14% in 30 days, no extra staff?
